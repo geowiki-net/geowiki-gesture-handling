@@ -1,0 +1,22 @@
+{
+  "name": "@geowiki-net/geowiki-gesture-handling",
+  "version": "0.0.0",
+  "description": "Enable gesture handling for Geowiki (uses Leaflet.GestureHandling)",
+  "main": "src/gesture-handling.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geowiki-net/geowiki-gesture-handling.git"
+  },
+  "author": "Stephan Bösch-Plepelits <skunk@xover.mud.at>",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/geowiki-net/geowiki-gesture-handling/issues"
+  },
+  "homepage": "https://github.com/geowiki-net/geowiki-gesture-handling#readme",
+  "dependencies": {
+    "leaflet-gesture-handling": "^1.2.2"
+  }
+}
